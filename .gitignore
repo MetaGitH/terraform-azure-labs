@@ -1,5 +1,14 @@
+# Terraform files
 .terraform/
 *.tfstate
 *.tfstate.*
-.terraform.lock.hcl
 crash.log
+
+# Executables
+*.exe
+
+# Terraform binaries
+terraform.exe
+
+# Kubernetes binaries
+kubectl.exe
