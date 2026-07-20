@@ -7,3 +7,7 @@ variable "location" {
   description = "Azure Region"
   type        = string
 }
+variable "storage_account_name" {
+  description = "Globally unique Azure Storage Account name"
+  type        = string
+}
